@@ -1,64 +1,64 @@
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: overall
-  value: 74.38
+  value: 80.52
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: android_studio_macos
-  value: 71.25
+  value: 75.0
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: autocad_windows
-  value: 38.24
+  value: 55.88
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: blender_windows
-  value: 76.06
+  value: 78.87
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: davinci_macos
-  value: 65.91
+  value: 72.73
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: eviews_windows
-  value: 92.0
+  value: 94.0
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: excel_macos
-  value: 81.25
+  value: 87.5
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
@@ -67,25 +67,25 @@
   value: 52.63
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: illustrator_windows
-  value: 64.52
+  value: 77.42
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: inventor_windows
-  value: 71.43
+  value: 85.71
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
@@ -94,150 +94,149 @@
   value: 82.0
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: macos_common_macos
-  value: 78.46
+  value: 76.92
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: matlab_macos
-  value: 86.02
+  value: 87.1
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: origin_windows
-  value: 46.77
+  value: 58.06
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: photoshop_windows
-  value: 80.39
+  value: 86.27
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: powerpoint_windows
-  value: 87.8
+  value: 91.46
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: premiere_windows
-  value: 57.69
+  value: 75.0
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: pycharm_macos
-  value: 75.64
+  value: 84.62
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: quartus_windows
-  value: 73.33
+  value: 91.11
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: solidworks_windows
-  value: 63.64
+  value: 76.62
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: stata_windows
-  value: 61.22
+  value: 71.43
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: unreal_engine_windows
-  value: 82.86
+  value: 91.43
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: vivado_windows
-  value: 77.5
+  value: 82.5
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: vmware_macos
-  value: 92.68
+  value: 95.12
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: vscode_macos
-  value: 85.45
+  value: 87.27
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: windows_common_windows
-  value: 66.67
+  value: 72.84
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
 
 - dataset:
     id: likaixin/ScreenSpot-Pro
     task_id: word_macos
-  value: 95.24
+  value: 92.86
   source:
     url: https://github.com/milesWWW/dvb-fovea-grounding
-    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    name: DVB-Fovea v2 (Multi-Res Spatial Kernel Consensus)
     user: mileswang
-
