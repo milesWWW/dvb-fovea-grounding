@@ -1,30 +1,243 @@
 - dataset:
     id: likaixin/ScreenSpot-Pro
-    task_id: gui_grounding
+    task_id: overall
   value: 74.38
-  date: "2026-12-04"
   source:
-    name: DVB-Fovea Cross-Model Foveal Saccade & Spatial Kernel Consensus (Consumer Local Hardware)
-  metrics:
-    overall_micro_avg: 74.38
-    text_avg: 84.65
-    icon_avg: 57.78
-    median_error_px: 6.0
-    cad_text: 74.11
-    cad_icon: 43.75
-    cad_avg: 66.67
-    creative_text: 81.82
-    creative_icon: 49.65
-    creative_avg: 68.33
-    dev_text: 92.21
-    dev_icon: 63.45
-    dev_avg: 78.26
-    os_text: 83.18
-    os_icon: 64.04
-    os_avg: 74.49
-    office_text: 92.66
-    office_icon: 75.47
-    office_avg: 88.70
-    scientific_text: 86.11
-    scientific_icon: 55.45
-    scientific_avg: 72.83
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: android_studio_macos
+  value: 71.25
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: autocad_windows
+  value: 38.24
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: blender_windows
+  value: 76.06
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: davinci_macos
+  value: 65.91
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: eviews_windows
+  value: 92.0
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: excel_macos
+  value: 81.25
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: fruitloops_windows
+  value: 52.63
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: illustrator_windows
+  value: 64.52
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: inventor_windows
+  value: 71.43
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: linux_common_linux
+  value: 82.0
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: macos_common_macos
+  value: 78.46
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: matlab_macos
+  value: 86.02
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: origin_windows
+  value: 46.77
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: photoshop_windows
+  value: 80.39
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: powerpoint_windows
+  value: 87.8
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: premiere_windows
+  value: 57.69
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: pycharm_macos
+  value: 75.64
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: quartus_windows
+  value: 73.33
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: solidworks_windows
+  value: 63.64
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: stata_windows
+  value: 61.22
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: unreal_engine_windows
+  value: 82.86
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: vivado_windows
+  value: 77.5
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: vmware_macos
+  value: 92.68
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: vscode_macos
+  value: 85.45
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: windows_common_windows
+  value: 66.67
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: word_macos
+  value: 95.24
+  source:
+    url: https://github.com/milesWWW/dvb-fovea-grounding
+    name: DVB-Fovea (Qwen3.8-27B + Holo1.5-3B + Qwen3.5-9B)
+    user: mileswang
+
