@@ -1,0 +1,30 @@
+- dataset:
+    id: likaixin/ScreenSpot-Pro
+    task_id: gui_grounding
+  value: 74.38
+  date: "2026-12-04"
+  source:
+    name: DVB-Fovea Cross-Model Foveal Saccade & Spatial Kernel Consensus (Consumer Local Hardware)
+  metrics:
+    overall_micro_avg: 74.38
+    text_avg: 84.65
+    icon_avg: 57.78
+    median_error_px: 6.0
+    cad_text: 74.11
+    cad_icon: 43.75
+    cad_avg: 66.67
+    creative_text: 81.82
+    creative_icon: 49.65
+    creative_avg: 68.33
+    dev_text: 92.21
+    dev_icon: 63.45
+    dev_avg: 78.26
+    os_text: 83.18
+    os_icon: 64.04
+    os_avg: 74.49
+    office_text: 92.66
+    office_icon: 75.47
+    office_avg: 88.70
+    scientific_text: 86.11
+    scientific_icon: 55.45
+    scientific_avg: 72.83
